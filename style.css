@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Barlow", sans-serif;
+}
+
+.main-container {
+  background-color: rgb(223, 216, 198);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: white;
+  height: 440px;
+  max-width: 595px;
+  display: flex;
+  flex-direction: row;
+  border-radius: 10px 10px 10px 10px;
+}
+
+img {
+  height: 440px;
+  width: 380px;
+  border-radius: 10px 0 0 10px;
+  text-align: center;
+}
+.perfume-content {
+  padding: 25px;
+}
+.perfume {
+  color: rgb(153, 152, 152);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 5px;
+}
+
+h1 {
+  font-size: 39px;
+  line-height: 36px;
+  color: #000;
+  margin-top: 16px;
+}
+
+p {
+  color: rgb(124, 123, 123);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  margin-top: 19px;
+  margin-bottom: 19px;
+}
+
+.perfume-price {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sales-price {
+  font-size: 37px;
+  font-weight: 800;
+  color: rgb(40, 90, 40);
+}
+
+.discount-price {
+  font-size: 17px;
+  font-weight: 500;
+  color: rgb(137, 139, 141);
+  text-decoration: line-through;
+}
+
+.card-btn {
+  font-size: 15px;
+  font-weight: 600;
+  background-color: rgb(40, 90, 40);
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  width: 250px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.card-btn:hover {
+  background-color: white;
+  color: rgb(40, 90, 40);
+  border: 1px solid rgb(40, 90, 40);
+  transition-duration: 1s;
+}
